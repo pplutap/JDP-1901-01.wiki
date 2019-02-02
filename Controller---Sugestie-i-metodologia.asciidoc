@@ -5,10 +5,11 @@
        * dla metody GET @GetMapping
        * dla metody PUT @PutMapping
        * dla metody DELETE @DeleteMapping
-   b) w przypadku endpointów przyjmujących JSON w RequestBody nie dopisujemy w adnotacjach consume=JSON... (nadmiarowe)
+   b) w przypadku endpointów przyjmujących JSON w RequestBody nie 
+      dopisujemy w adnotacjach consume=JSON... (nadmiarowe)
    c) endpoint ma zwracać klasę DTO na zewnątrz 
-   d) w przypadku gdy metoda ma operować na obiekcie encji, przekształcamy przyjęty DTO użytkownika 
-      w klasie mapper i      przekazujemy do klas servicowych
+   d) w przypadku gdy metoda ma operować na obiekcie encji, przekształcamy 
+      przyjęty DTO użytkownika w klasie mapper i przekazujemy do klas servicowych
 
 **2. Przejrzystość struktury pilków **
 
@@ -27,9 +28,11 @@
     c) używamy Loomboka - ale z głową bez nadmiarowych metod
     d) Klasy DTO i Encje na tym etapie mają zawierać jedynie metody potrzebne do pracy 
        w Controllerze testowym tj.    gettery
-    e) aby można przejść do wykonania testów endpointów dobrze aby Controllery zwracały jakieś DTO 
-    - w przypadku dodawania używamy "addSomething" - na obecnym poziomie metoda mogła 
-      by zwracac nowe DTO uwzględniając dane które podajemy wejściowo np:
+    e) aby można przejść do wykonania testów endpointów dobrze aby Controllery
+        zwracały jakieś DTO 
+       - w przypadku dodawania używamy "addSomething" - na obecnym 
+         poziomie metoda mogłaby zwracać nowe DTO uwzględniając dane,
+         które podajemy wejściowo np:
 
      ( **podaje** json { 
                     "id" : "1",
@@ -43,7 +46,8 @@
      - w przypadku listy (liste obiektów DTO (wpisać na sztywno najlepiej),
      - w przypadku update, deleta, getid ( podobnie niech zwraca to co podajemy
        lub niech tworzy na podstawie tego co podajemy w zapytaniu do controllera)
-      f) wstrzykiwanie poprzez argument jest poprawne, ale używamy wszyscy wstrzykiwań poprzez konstruktor
+      f) wstrzykiwanie poprzez argument jest poprawne, ale używamy wszyscy
+         wstrzykiwań poprzez konstruktor
      
       Zamiast:
       @Autowired
@@ -62,7 +66,8 @@
 **4. Praca z Board Jira**
 
    a) Po zrobieniu, pobraniu, przekazaniu kazdy z nas odpowiednio przeklada zadanie
-   b) Mentorzy jesli mają uwagi na etapie review, cofaja do etapu Queued i przypisują do kursanta, wracamy do pkt a)
+   b) Mentorzy jesli mają uwagi na etapie review, cofaja do etapu Queued i 
+      przypisują do kursanta, wracamy do pkt a)
    c) Mentorzy po review poprawnym przekazują do opcji DONE 
 
 
