@@ -1,3 +1,7 @@
+UPDATE:
+- rozszerzenie pakiety domain o pakiety, dao (hibernate), dto, entity
+
+
 **1. W ramach adnotacji pojedyńczego endpointu:**
 
    a) stosujemy skrócone adnotacje, tj:
@@ -15,7 +19,10 @@
 
    Pracujmy na pakietach stworzony w klasie com.kodilla.ecommerce
        * CONTROLER - dla wszystkich klas Controller
-       * DOMAIN - dla klas domain (Encje i DTO)  
+       * DOMAIN - a w nim pakietów  
+             -> Dto
+             -> Dao
+             -> Entity
        * MAPPER - dla klas mapper
        * REPOSITORY - dla klas repository
        * SERVICE - dla klas service (dwie ostatnie na danym etapie nie potrzebne nam są,
