@@ -1,5 +1,5 @@
 UPDATE:
-- rozszerzenie pakiety domain o pakiety, dao (hibernate), dto, entity
+- rozszerzenie pakiety domain o pakiety dto, entity
 
 
 **1. W ramach adnotacji pojedyńczego endpointu:**
@@ -21,7 +21,6 @@ UPDATE:
        * CONTROLER - dla wszystkich klas Controller
        * DOMAIN - a w nim pakietów  
              -> Dto
-             -> Dao
              -> Entity
        * MAPPER - dla klas mapper
        * REPOSITORY - dla klas repository
