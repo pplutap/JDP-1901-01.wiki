@@ -1,7 +1,12 @@
-### Instrukcja uruchomienia frontendu lokalnie.
+# Nowa Wersja 
 
-1. W folderze MAMP\htdocs musisz utworzyć sobie nowy podfolder o nazwie np. "ecommercee" i wypakować tam całą zawartość frontendu ściągniętą z repozytorium.
-2. Następnie po uruchomieniu programu MAMP i w momencie kiedy wystartują Apache Server i MySql Server po wejściu w http://localhost:8888/ecommercee/ uzyskujesz dostęp do strony naszego sklepu.
+## Odpalanie frontendu lokalnie 
+- Musicie ściągnąć sobie npm ([download npm](https://nodejs.org/en/)).
+- Trzeba pobrać też front z repozytorium ([repo front](https://github.com/pplutap/JDP-1901-01_front)), możecie to też sobie odpalić w intellij 
+- Następnie w terminalu należy wejść do lokalizacji gdzie trzymacie front, wykonać dwie komendy 1) npm install  2) npm start
+- W pliku build\src\scripts\endpoints.js należy pozamieniać wszystkie wartości 4000 na 8080.
+- Odpalić aplikację backendową i można działać.
+- Strona główna sklepu: http://localhost:3000/  
+- Możliwość dodawania produktów itp. tutaj: http://localhost:3000/admin-products
 
-### Połączenie backendu z frontendem
-Teraz pozostaje kwestia połączenia back z frontendem, zakładam że kluczem jest plik endpoint.js który znajdziecie w ścieżce: MAMP\htdocs\ecommercee\build\src\scripts ale niestety nie umiem doprowadzić tego do działania na ten moment. 
+No i teraz dopracowanie tego żeby działało, może zdążymy w 24h;]
