@@ -8,5 +8,8 @@
 - Odpalić aplikację backendową i można działać.
 - Strona główna sklepu: http://localhost:3000/  
 - Możliwość dodawania produktów itp. tutaj: http://localhost:3000/admin-products
+- Aby sklep działał poprawnie to trzeba jeszcze dorzucić adnotacje @CrossOrigin("*") w kontrolerach (można to zrobić jednym dopiskiem gdzieś ale jeszcze nie wiem gdzie dokładnie)
+
+- W razie problemów można też zmienić w application.properties wartość spring.jpa.hibernate.ddl-auto na create żeby stworzył sobie od nowa tabele
 
 No i teraz dopracowanie tego żeby działało, może zdążymy w 24h;]
